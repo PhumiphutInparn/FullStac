@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 01</title>
+    <link rel="stylesheet" href="lab1.css">
+</head>
+
+<body>
+    <h1>Register Form</h1>
+    <form method="post" action="/submit">
+        <table>
+            <tr>
+                <td><label for="naem">Enter your name</label></td>
+                <td><input type="text" id="name" name="name" required></td>
+            </tr>
+            <tr>
+                <td><label for="age">Enter your age</label></td>
+                <td><input type="number" id="age" name="age" required></td>
+
+            </tr>
+            <tr>
+                <td><label for="gender">Select your gender</label></td>
+                <td> <input type="radio" id="gender" name="gender" value="M">Male
+                <input type="radio" id="gender" name="gender" value="W">Women
+                <input type="radio" id="gender" name="gender" value="O">Orter</td>
+
+            </tr>
+            <tr>
+                <td><label for="name">Enter your address country:</label></td>
+                <td><select name="country" id="country">
+            <option value="India">India</option>
+            <option value="USA">เมกา</option>
+            <option value="Thai">ไทย</option>
+            <option value="Cannada">Cannada</option>
+            <option value="Australia">Australia</option>
+            
+        </select></td>
+            </tr>
+
+            <tr>
+                <td><label for="address">Enter your address:</label></td>
+                <td><textarea name="address" id="address" rows="4" cols="50">   
+        </textarea></td>
+            </tr>
+
+            <tr>
+                <td>
+        <label for="martialStatus">Are your married:?</label></td>
+        <td><input type="checkbox" id="martialStatus" name="martialStatus" value="Married"></td>
+            </tr>
+        </table>
+
+       
+
+    </form>
+
+    <div class="outer-div"
+     style="width: 200px; height:200px;">
+        This is orter 
+        <div style="width: 50px; height:50px; " id="innerDiv">
+            This is inner div
+        </div>
+
+    </div>
+    <input type="submit" value="Submit">
+    
+</body>
+</html>
